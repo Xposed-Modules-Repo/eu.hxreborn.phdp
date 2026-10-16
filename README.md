@@ -7,7 +7,7 @@ Xposed module that renders download progress as an animated ring around the came
 <div align="center">
 
 ![Android CI](https://github.com/hxreborn/punch-hole-download-progress/actions/workflows/android-ci.yml/badge.svg)
-![Kotlin](https://img.shields.io/badge/Kotlin-2.3.21-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![Kotlin](https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fhxreborn%2Fpunch-hole-download-progress%2Fmain%2Fgradle%2Flibs.versions.toml&query=%24.versions.kotlin&label=Kotlin&color=7F52FF&style=flat&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/API-28%2B-3DDC84?logo=android&logoColor=white)
 
 </div>
@@ -21,14 +21,17 @@ Xposed module that renders download progress as an animated ring around the came
 - Progress ring around the camera cutout (via native `DisplayCutout` API) with per-state color, thickness, opacity, and direction (active/completed/failed)
 - Completion animations with optional haptic feedback
 - Download counter badge
+- [Duo Status Bar](https://github.com/kvmy666/duoStatusBar) integration: download progress drawn on the Duo ring (System > Integrations, needs Duo [1.4.3-beta.1](https://github.com/kvmy666/duoStatusBar/releases/tag/24-1.4.3-beta.1) or newer)
+- Download speed label reading the receive counters of the interface carrying the download (whole-device traffic, not per-download), in bits or bytes per second
 - Per-rotation calibration for text and badge offsets
-- Material 3 Expressive settings UI
+- Foldable support with separate ring calibration for each posture (folded/unfolded)
+- In-app module reload, applying a module update without restarting SystemUI on frameworks with libxposed API 102
 - Test mode, battery saver rendering, and pill-cutout path support
 
 ## Requirements
 
 - Android 9+ (API 28)
-- Xposed Manager with API 101 support (official LSPosed recommended)
+- Xposed Manager with libxposed API 101 support (official LSPosed recommended)
 - Root optional (only needed for `Restart SystemUI`)
 
 ## Installation
