@@ -25,13 +25,13 @@ Xposed module that renders download progress as an animated ring around the came
 - Download speed label reading the receive counters of the interface carrying the download (whole-device traffic, not per-download), in bits or bytes per second
 - Per-rotation calibration for text and badge offsets
 - Foldable support with separate ring calibration for each posture (folded/unfolded)
-- In-app module reload, applying a module update without restarting SystemUI on frameworks with libxposed API 102
+- Hot reload, applying a module update without restarting SystemUI on frameworks with libxposed API 102
 - Test mode, battery saver rendering, and pill-cutout path support
 
 ## Requirements
 
 - Android 9+ (API 28)
-- Xposed Manager with libxposed API 101 support (official LSPosed recommended)
+- An Xposed manager with libxposed API 101 support, such as Vector 2.1 or newer (API 102, from Vector 2.2, adds hot reload)
 - Root optional (only needed for `Restart SystemUI`)
 
 ## Installation
@@ -43,7 +43,7 @@ Xposed module that renders download progress as an animated ring around the came
    <a href="https://github.com/hxreborn/punch-hole-download-progress/releases"><img src="https://raw.githubusercontent.com/hxreborn/punch-hole-download-progress/main/.github/assets/badge_github.png" height="60" alt="Get it on GitHub" /></a>
    <a href="http://apps.obtainium.imranr.dev/redirect.html?r=obtainium://app/%7B%22id%22%3A%22eu.hxreborn.phdp%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fhxreborn%2Fpunch-hole-download-progress%22%2C%22author%22%3A%22rafareborn%22%2C%22name%22%3A%22Punch-hole%20Download%20Progress%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%7D%22%7D"><img src="https://raw.githubusercontent.com/hxreborn/punch-hole-download-progress/main/.github/assets/badge_obtainium.png" height="60" alt="Get it on Obtainium" /></a>
 
-2. Install and enable the module in LSPosed.
+2. Install and enable the module in your Xposed manager.
 3. Scope to `com.android.systemui`
 4. Restart SystemUI or reboot the device
 
